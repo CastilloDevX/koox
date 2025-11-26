@@ -1,3 +1,5 @@
 # koox_app
 
-A new Flutter project.
+Integrantes del equipo:
+- Jose Manuel Castillo Queh
+- Gabriel Chi Vidal
